@@ -29,5 +29,5 @@
 ** SONP
 ** JSONFeed
 
-Деякі можливості залежать від вже обраних користувачем, для детальнішої інформації див. <a>https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/</a>
+Деякі можливості залежать від вже обраних користувачем, для детальнішої інформації див. [https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/]
 
