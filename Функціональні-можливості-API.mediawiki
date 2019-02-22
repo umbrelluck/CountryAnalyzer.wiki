@@ -31,6 +31,6 @@
 
 Деякі можливості залежать від вже обраних користувачем, для детальнішої інформації див. [https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/]
 
-Список міст: [https://github.com/lutangar/cities.json]
+Список міст: [https://github.com/lutangar/cities.json]<br/>
 Список країн: [https://github.com/samayo/country-json/blob/master/src/country-by-name.json]
 
