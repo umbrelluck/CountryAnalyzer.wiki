@@ -1,1 +1,9 @@
-то
+'''Спонсор проекту (Project Sponsor)'''
+----
+'''Бізнес потреба (Business Need)'''
+----
+'''Бізнес вимоги (Business Requirements)'''
+----
+'''Бізнес вигоди (користь) (Business Value)'''
+----
+'''Питання та обмеження (Special Issues or Constraints)'''
