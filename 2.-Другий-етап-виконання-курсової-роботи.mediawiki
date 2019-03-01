@@ -11,5 +11,15 @@
 == Нефункціональні вимоги ==
 
 == Опис даних, з якими працює програма ==
+В процесі виконання програма працює із JSON файлами двох видів: графік емоцій та список країн, що цікавилися даною темою.<br/>
+===== Графік емоцій стосовно запиту "usa" =====
+<nowiki>{"tonechart": [ { "bin": -26, "count": 2, "toparts": [{ "url": "http://www.prajasakti.com/Article/BreakingNews/2095346", "title": "అమెరికా విధిస్తున్న ఆంక్షలు  ఆర్థిక ఉగ్రవాదం  : హస్సన్‌ రుహని" },{ "url": "http://www.prajasakti.com/Article/TaajaVarthalu/2095346", "title": "అమెరికా విధిస్తున్న ఆంక్షలు  ఆర్థిక ఉగ్రవాదం  : హస్సన్‌ రుహని" }] },{ "bin": -25, "count": 0, "toparts": [] },{ "bin": -24, "count": 0, "toparts": [] },{ "bin": -23, "count": 0, "toparts": [] },{ "bin": -22, "count": 0, "toparts": [] },{ "bin": -21, "count": 0, "toparts": [] },{ "bin": -20, "count": 2, "toparts": [{ "url": "https://www.azatutyun.am/a/29655710.html", "title": "ԱՄՆ - ը դատապարտում է Իրանին բանտում հացադուլ հայտարարած ակտիվիստի մահվան համար" },{ "url": "https://hirtv.hu/ahirtvhirei/magyar-gyanusitottja-is-van-a-veronai-busz-balesetnek-2474385", "title": "Magyar gyanúsítottja is van a veronai busz balesetnek" }] },{ "bin": -19, "count": 1, "toparts": [{ "url": "http://cagdasses.com/abdnin-suriye-karariyla-ilgili-irandan-aciklama-28865.html", "title": "ABDnin Suriye kararıyla ilgili İrandan açıklama ! " }] },{ "bin": -18, "count": 3, "toparts": [{ "url": "https://www.delfi.lv/news/arzemes/asv-ilinoisas-stata-izcelusies-apsaude.d?id=50835383", "title": "ASV Ilinoisas štatā izcēlusies apšaude" },{ "url": "https://www.divyabhaskar.co.in/news/BUS-LNEWS-HDLN-huawei-case-in-us-criminal-case-registered-us-will-demand-extradition-of-cfo-meng-wanzhou-gujarati-news-6015612.html", "title": "Huawei Case in US criminal case registered US will demand extradition of cfo Meng Wanzhou | અમેરિકાએ હુવાવેની વિરુદ્ધ ક્રિમિનલ કેસ કર્યો , CFOના પ્રત્યાર્પણની માંગ કરશે" }, ...</nowiki>
+Значення, які потрібні для аналізу:
+* bin - відповідає за рівень емоційного забарвлення 
+**<-1 - негативні
+**між -1 та 1 - нейтральні
+**>1 - позитивні)
+* count - кількість новин із даним забарвленням
+
 
 == Опис можливостей модулів, пакунків модулів, бібліотек ==
