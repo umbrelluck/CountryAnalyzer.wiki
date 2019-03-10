@@ -30,13 +30,13 @@
 Наглядніше тут: [https://api.gdeltproject.org/api/v2/doc/doc?query=usa&mode=TimelineSourceCountry]<br/>
 
 == Опис можливостей модулів, пакунків модулів, бібліотек, що викорустовуються в програмі ==
-*Бібліотеки
-**json
-***loads()- зчитує JSON file
-***dump() - дозволяє записувати в JSON файл
-**datetime
-***datetime.now() - дозволяє дізнатися поточний час, використовується аби оновлювати базові дані 
-**sys
-***exit()
-**urllib.request
-***urlopen().read().decode()
+===Бібліотеки===
+*json
+**loads()- зчитує JSON file
+**dump() - дозволяє записувати в JSON файл
+*datetime
+**datetime.now() - дозволяє дізнатися поточний час, використовується аби оновлювати базові дані 
+*sys
+**exit() - вихід із програми
+*urllib.request
+**urlopen().read().decode() - перехід за посиланням та зчитування всієї інформації
