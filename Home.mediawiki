@@ -1,0 +1,13 @@
+=CountryAnalyzer=
+==Призначення==
+Програма CountryAnalizer визначає рівень стабільності країни за емоційним забарвленням новин про неї. За потребою може здійснюватися глибший аналіз країни за специфічними темами (напр екологічний стан, корупція тощо).
+==Встановлення та використання==
+<nowiki>
+git clone https://github.com/umbrelluck/CountryAnalyzer.git
+cd CountyAnalyzer/
+python main.py
+</nowiki><br/>
+Перед використанням переконайтеся, що у вас встановлені бібліотеки <nowiki>json</nowiki>, <nowiki>datetime</nowiki>, <nowiki>sys</nowiki>, <nowiki>urllib.request</nowiki>, <nowiki>copy</nowiki>.<br/>
+
+У разі відсутності певної бібліотеки `pip install <ім'я бібліотеки>`
+
